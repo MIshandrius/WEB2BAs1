@@ -98,4 +98,9 @@ button:hover {
     .container {
         padding: 20px;
     }
+
+    input, button {
+        font-size: 14px;
+        padding: 10px;
+    }
 }

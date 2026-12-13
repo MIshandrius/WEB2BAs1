@@ -1,9 +1,9 @@
-const form = document.getElementById('bmi-form');
+const form = document.getElementById('bmiForm');
 const result = document.getElementById('result');
 
 form.addEventListener('submit', async (e) => {
 
-    event.preventDefault();
+    e.preventDefault();
 
     const weight = document.getElementById('weight').value;
     const height = document.getElementById('height').value;
