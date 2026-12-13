@@ -13,11 +13,17 @@ app.get('/', (req, res) => {
 app.post("/calculate-bmi", (req, res) => {
     const weight = Number(req.body.weight);
     const height = Number(req.body.height);
+    const heightcm = height * 0.01;
 
     if(weight <= 0 || height <= 0) {
         return res.status(400).json({ error: "Weight and height must be positive numbers." });
     }
-    const bmi = weight / (height * height)
+    
+    const bmi = weight / (heightcm * heightcm);
+
+    console.log("Weight:", weight);
+    console.log("Height:", heightcm);
+    console.log("Calculated BMI:", bmi);
 
     let category;
 
