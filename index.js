@@ -1,13 +1,14 @@
 const express = require('express');
 const app = express();
 const port = 3000;
+const path = require('path');
 
 // middleware
-app.use(express.static(path.join((__dirname, 'public'))));
+app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.urlencoded({ extended: true }));
 
 app.get('/', (req, res) => {
-  res.sendFile(path.join((__dirname, 'public', 'main.html')));
+  res.sendFile(path.join(__dirname, 'public', 'main.html'));
 });
 
 app.post("/calculate-bmi", (req, res) => {
@@ -32,10 +33,10 @@ app.post("/calculate-bmi", (req, res) => {
     if(bmi < 18.5) {
         category = "Underweight";
     } 
-    else if(bmi < 25) {
+    else if(bmi <= 24.9) {
         category = "Normal weight";
     } 
-    else if(bmi < 30) {
+    else if(bmi <= 29.9) {
         category = "Overweight";
     } 
     else {
