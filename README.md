@@ -62,6 +62,13 @@ WEB2BAs1/
 
 6.Screenshots
 
+![BMI Calculator](screenshots/bmi-calculator.png)
+
+![BMI Calculator](screenshots/bmi-calculator2.png)
+
+![BMI Calculator](screenshots/bmi-calculator3.png)
+
+
 
 
 
