@@ -62,10 +62,7 @@ WEB2BAs1/
 
 6.Screenshots
 
-<img width="667" height="852" alt="Screenshot 2026-12-13 182351" src="https://github.com/user-attachments/assets/c7aea185-c8ee-4170-b944-6d8527acab15" />
 
-<img width="636" height="849" alt="Screenshot 2026-12-13 183757" src="https://github.com/user-attachments/assets/22d06ec6-b0fc-43e8-9130-b1e417ac4873" />
 
-<img width="685" height="778" alt="Screenshot 2026-12-13 182357" src="https://github.com/user-attachments/assets/6cdf9ef1-dda2-4b08-a5ba-e40e6c94e423" />
 
 
