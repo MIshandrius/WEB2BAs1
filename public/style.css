@@ -7,8 +7,9 @@ body {
     font-family: Segoe UI, sans-serif;
     background: #B3FFB3;
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
+    
     min-height: 100vh;
     margin: 0;
 }
@@ -20,6 +21,15 @@ body {
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 4px 8px rgba(245, 238, 220, 0.5);
+}
+
+.button-container {
+    display: flex;
+    gap:10px;
+}
+
+.button-container button {
+    flex: 1;
 }
 
 h1 {
@@ -44,7 +54,7 @@ input {
 button {
     width: 100%;
     padding: 13px;
-    margin-top: 25px;
+    margin-top: 17px;
     background: #A6D3A0;
     color: white;
     border: none;
@@ -54,7 +64,7 @@ button {
 }
 
 button:hover {
-    background: #414db5;
+    background: #457e49;
 }
 
 #result {
@@ -63,6 +73,7 @@ button:hover {
     border-radius: 8px;
     text-align: center;
     font-weight: bold;
+    box-shadow: 0 4px 8px rgba(113, 182, 111, 0.5);
 }
 
 #result:empty {
@@ -70,27 +81,27 @@ button:hover {
 }
 
 .normal-weight {
-    background: #d4edda;
+    background: #caffd1;
     color: #155724;
 }
 
 .underweight {
-    background: #cce5ff;
+    background: #ffe7cc;
     color: #004085;
 }
 
 .overweight {
-    background: #fff3cd;
+    background: #ffdeae;
     color: #856404;
 }
 
 .obese {
-    background: #f8d7da;
+    background: #ffd1d5;
     color: #721c24;
 }
 
 .error {
-    background: #f8d7da;
+    background: #ddc5c7;
     color: #721c24;
 }
 

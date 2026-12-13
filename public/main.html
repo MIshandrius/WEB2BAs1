@@ -4,25 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BMI Calculator</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+    <link rel="stylesheet" href="style.css">    
 </head>
 <body>
+    
     
     <form id="bmiForm" class="container" action="/calculate-bmi" method="POST">
         <h1>BMI Calculator</h1>
         <label for="weight">Weight (kg):</label>
-        <input type="number" id="weight" name="weight" required>
+        <input type="number" id="weight" name="weight" min="0.1" step="any" required>
         <br><br>
         <label for="height">Height (cm):</label>
-        <input type="number" id="height" name="height" required>
+        <input type="number" id="height" name="height" min = "0.1" step="any" required>
         <br><br>
-        <button type="submit">Calculate BMI</button>
+        <div class="button-container">
+            <button type="submit" id="submit">Calculate BMI</button>
+            <button type="reset" id="resetButton">Reset</button>
+        </div>
         <br><br>
         <div id="result"></div>
     </form>
+
     <script src="script.js"></script>
 </body>
 </html>

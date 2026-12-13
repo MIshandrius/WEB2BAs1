@@ -1,12 +1,20 @@
 const form = document.getElementById('bmiForm');
 const result = document.getElementById('result');
 
+const calculateBtn = document.getElementById('submit');
+const resetBtn = document.getElementById('resetButton');
+
+
 form.addEventListener('submit', async (e) => {
 
     e.preventDefault();
 
     const weight = document.getElementById('weight').value;
     const height = document.getElementById('height').value;
+
+    calculateBtn.disabled = true;
+    resetBtn.disabled = true;
+    calculateBtn.textContent = "Calculating...";
 
     try{
         const response = await fetch("/calculate-bmi", {
@@ -40,6 +48,16 @@ form.addEventListener('submit', async (e) => {
         result.className = "error";
     }
 
-    
+    finally{
+        calculateBtn.disabled = false;
+        resetBtn.disabled = false;
+        calculateBtn.textContent = "Calculate BMI";
+    }
+
+});
+
+form.addEventListener('reset', () => {
+    result.textContent = "";
+    result.className = "";
 });
 
